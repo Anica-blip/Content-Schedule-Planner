@@ -50,15 +50,16 @@ function toggleNavPanel() {
 
 // Map of Supabase key values to nav icon position index
 const NAV_MAPPING = {
-    'memos':     0,
+    'notes':     0,
     'voice':     1,
     'chatroom':  2,
     'ai':        3,
-    'supabase':  4,
-    'railway':   5,
-    'password':  6,
-    'mobile':    7,
-    'dashboard': 8
+    'projects':  4,
+    'supabase':  5,
+    'cloudflare':6,
+    'password':  7,
+    'mobile':    8,
+    'dashboard': 9
 };
 
 async function loadNavLinksFromSupabase() {
