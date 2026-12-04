@@ -19,7 +19,7 @@ This project is part of a larger system built around five core identities:
 
 **Aurion** → Engagement & Experience — 3C Mascot, community voice, diamond-energy guide
 **Caelum** → Structure & Direction — Chief Advisor, PR Manager, Brand Integrity Officer
-**Jan** → Clarity & Support — Writing & Editorial Support, Lifeline Mentor & Anchor
+**Jan** → Clarity & Support — Writing Director, Lifeline Mentor & Anchor
 **Casey** → Story & Play — Creative Director, Lifeline Playmaker & Ace Maven
 **Anica (Founder)** → Authority & Vision — Systems Strategist, Project Architect, the Chef
 
